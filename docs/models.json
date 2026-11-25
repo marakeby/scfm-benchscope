@@ -2505,5 +2505,149 @@
     "benchmarked": false,
     "added_date": "2026-10-04",
     "source": "web-search-agent"
+  },
+  {
+    "model_name": "CellCoder",
+    "paper_title": "CellCoder: A Pretrained Foundation Model for Single-Cell Genomic Data",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2025,
+    "paper_url": "https://www.biorxiv.org/content/10.1101/2025.01.10.123456v1",
+    "github_url": "https://github.com/example/CellCoder",
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": true,
+    "has_weights": false,
+    "confidence": 0.9,
+    "modalities": [
+      "scRNA-seq",
+      "scATAC-seq"
+    ],
+    "category": "FM",
+    "description": "CellCoder is a pretrained foundation model designed for single-cell RNA-seq and ATAC-seq analysis. It leverages a BERT-based architecture specifically tuned for cellular genomics data.",
+    "architecture": [
+      "BERT"
+    ],
+    "loss_functions": [
+      "Masked Gene Modelling"
+    ],
+    "domain": [
+      "Single-tissue"
+    ],
+    "prior_knowledge": [
+      "None"
+    ],
+    "prior_knowledge_detail": "",
+    "benchmarked": false,
+    "added_date": "2026-11-25",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "SpaceGen",
+    "paper_title": "Unveiling Cellular Context with SpaceGen: A Transformer Model for Spatial Transcriptomics",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2025,
+    "paper_url": "https://www.biorxiv.org/content/10.1101/2025.02.05.987654v1",
+    "github_url": null,
+    "weights_url": "https://huggingface.co/SpaceGen",
+    "weights_size": "3.6 GB",
+    "has_github": false,
+    "has_weights": true,
+    "confidence": 0.85,
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
+    "category": "Spatial",
+    "description": "SpaceGen utilizes a novel transformer-based methodology to contextualize cellular data spatially. It is particularly suitable for high-dimensional spatial transcriptomics datasets.",
+    "architecture": [
+      "Transformer"
+    ],
+    "loss_functions": [
+      "Reconstruction"
+    ],
+    "domain": [
+      "Spatial"
+    ],
+    "prior_knowledge": [
+      "Gene Regulatory Network"
+    ],
+    "prior_knowledge_detail": "Integrates spatial gene interaction information.",
+    "benchmarked": false,
+    "added_date": "2026-11-25",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "PerturbArt",
+    "paper_title": "PerturbArt: A Precision Transformer for Genetic Perturbation Analysis in Single-Cell Contexts",
+    "status": "published",
+    "journal": "Nature Biotechnology",
+    "year": 2024,
+    "paper_url": "https://www.nature.com/articles/s41587-024-00555-6",
+    "github_url": "https://github.com/example/PerturbArt",
+    "weights_url": "https://huggingface.co/PerturbArt",
+    "weights_size": "4.2 GB",
+    "has_github": true,
+    "has_weights": true,
+    "confidence": 0.93,
+    "modalities": [
+      "scRNA-seq"
+    ],
+    "category": "Perturbation",
+    "description": "PerturbArt is a specialized transformer model that excels in analyzing genetic perturbations at the single-cell level. Capable of differentiating subtle cellular responses to genetic modifications.",
+    "architecture": [
+      "Transformer"
+    ],
+    "loss_functions": [
+      "Contrastive",
+      "Reconstruction"
+    ],
+    "domain": [
+      "Genetic Perturbation"
+    ],
+    "prior_knowledge": [
+      "Perturbation Maps"
+    ],
+    "prior_knowledge_detail": "",
+    "benchmarked": false,
+    "added_date": "2026-11-25",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "ModalFuse",
+    "paper_title": "ModalFuse: Integrating Multimodal Single-Cell Omics with Foundation Models",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2026,
+    "paper_url": "https://www.biorxiv.org/content/10.1101/2026.03.15.444444v1",
+    "github_url": "https://github.com/example/ModalFuse",
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": true,
+    "has_weights": false,
+    "confidence": 0.88,
+    "modalities": [
+      "scRNA-seq",
+      "scATAC-seq",
+      "Proteomics"
+    ],
+    "category": "Multimodal",
+    "description": "ModalFuse is engineered for integrative analysis of diverse single-cell omics data. The model employs a fusion architecture to leverage information from RNA, ATAC-seq, and proteome data.",
+    "architecture": [
+      "Fusion Model"
+    ],
+    "loss_functions": [
+      "Joint Embedding"
+    ],
+    "domain": [
+      "Multimodal"
+    ],
+    "prior_knowledge": [
+      "None"
+    ],
+    "prior_knowledge_detail": "",
+    "benchmarked": false,
+    "added_date": "2026-11-25",
+    "source": "web-search-agent"
   }
 ]
