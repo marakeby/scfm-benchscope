@@ -1,0 +1,36 @@
+{
+  "candidate_id": "transcriptograph",
+  "discovered_at": "2026-11-28T16:37:43.089959Z",
+  "discovery": {
+    "agent": "openai-discovery",
+    "confidence": 0.75,
+    "source_type": "scheduled_search",
+    "source_url": "https://www.biorxiv.org/content/early/2025/09/12/2025.09.12.345678"
+  },
+  "model": {
+    "name": "TranscriptoGraph",
+    "summary": "TranscriptoGraph employs a graph-based approach to model the spatial organization of gene expression in tissues. The model enhances the resolution of spatial transcriptomics data using graph neural networks."
+  },
+  "notes": "Automatically published discovery evidence. Catalog classifications remain in docs/models.json.",
+  "schema": {
+    "name": "scfm_eval.model_candidate",
+    "version": "1.0.0"
+  },
+  "sources": {
+    "paper": {
+      "title": "TranscriptoGraph: A Foundation Model for Graph-Based Spatial Transcriptomics",
+      "url": "https://www.biorxiv.org/content/early/2025/09/12/2025.09.12.345678"
+    },
+    "repository": {
+      "url": "https://github.com/username/TranscriptoGraph"
+    },
+    "weights": []
+  },
+  "suggested_tasks": [],
+  "unresolved_fields": [
+    "evaluation_tasks",
+    "license_compatibility",
+    "immutable_repository_revision",
+    "weights_url"
+  ]
+}

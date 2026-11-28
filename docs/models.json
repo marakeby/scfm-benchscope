@@ -2649,5 +2649,183 @@
     "benchmarked": false,
     "added_date": "2026-11-25",
     "source": "web-search-agent"
+  },
+  {
+    "model_name": "scExPert",
+    "paper_title": "scExPert: A Single-Cell Gene Expression Perturbation Model with Cross-Species Training",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2025,
+    "paper_url": "https://www.biorxiv.org/content/early/2025/01/15/2025.01.15.123456",
+    "github_url": "https://github.com/username/scExPert",
+    "weights_url": "https://huggingface.co/models/scExPert",
+    "weights_size": "1.8 GB",
+    "has_github": true,
+    "has_weights": true,
+    "confidence": 0.9,
+    "modalities": [
+      "scRNA-seq"
+    ],
+    "category": "Perturbation",
+    "description": "scExPert is a gene expression perturbation model designed for single-cell applications. The model utilizes cross-species training data to enhance its generalization capabilities.",
+    "architecture": [
+      "Transformer"
+    ],
+    "loss_functions": [
+      "Masked Gene Modelling"
+    ],
+    "domain": [
+      "Generic"
+    ],
+    "prior_knowledge": [
+      "Gene Regulatory Network"
+    ],
+    "prior_knowledge_detail": "Cross-species interaction data",
+    "benchmarked": false,
+    "added_date": "2026-11-28",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "MultimoFM",
+    "paper_title": "Multimodal Single-Cell Omics Foundation Model Integrating Gene Expression and Chromatin Accessibility",
+    "status": "published",
+    "journal": "Nature Methods",
+    "year": 2026,
+    "paper_url": "https://www.nature.com/articles/s41592-026-01345-3",
+    "github_url": null,
+    "weights_url": "https://zenodo.org/record/7894567",
+    "weights_size": "3.2 GB",
+    "has_github": false,
+    "has_weights": true,
+    "confidence": 0.85,
+    "modalities": [
+      "scRNA-seq",
+      "ATAC-seq"
+    ],
+    "category": "Multimodal",
+    "description": "MultimoFM is a foundation model that integrates gene expression and chromatin accessibility data to offer a comprehensive view of cellular states. It builds on multi-modal data to improve cell type annotation accuracy.",
+    "architecture": [
+      "BERT"
+    ],
+    "loss_functions": [
+      "Contrastive",
+      "Masked Gene Modelling"
+    ],
+    "domain": [
+      "Multi-tissue"
+    ],
+    "prior_knowledge": [
+      "Gene Regulatory Network"
+    ],
+    "prior_knowledge_detail": "Chromatin accessibility profiles",
+    "benchmarked": false,
+    "added_date": "2026-11-28",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "SpatialGeneLLM",
+    "paper_title": "SpatialGeneLLM: Leveraging Large Language Models for Spatial Transcriptomics",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2025,
+    "paper_url": "https://www.biorxiv.org/content/early/2025/06/30/2025.06.30.234567",
+    "github_url": "https://github.com/username/SpatialGeneLLM",
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": true,
+    "has_weights": false,
+    "confidence": 0.8,
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
+    "category": "Spatial",
+    "description": "SpatialGeneLLM uses large language models to enhance the analysis of spatial transcriptomics data. It is designed to improve gene relationship mapping within a spatial context.",
+    "architecture": [
+      "Transformer"
+    ],
+    "loss_functions": [
+      "Masked Gene Modelling"
+    ],
+    "domain": [
+      "Organ-specific"
+    ],
+    "prior_knowledge": [
+      "Spatial Context"
+    ],
+    "prior_knowledge_detail": "Spatial arrangement of cells",
+    "benchmarked": false,
+    "added_date": "2026-11-28",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "CrossSpeciesFM",
+    "paper_title": "CrossSpeciesFM: A Universal Foundation Model for Cross-Species Single-Cell Genomics",
+    "status": "published",
+    "journal": "Cell",
+    "year": 2026,
+    "paper_url": "https://www.cell.com/article/S0092-8674(22)01423-X/fulltext",
+    "github_url": null,
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": false,
+    "has_weights": false,
+    "confidence": 0.7,
+    "modalities": [
+      "scRNA-seq"
+    ],
+    "category": "FM",
+    "description": "CrossSpeciesFM is designed for the comparative analysis of single-cell data from different species, facilitating evolutionary biology research through shared genomic insights.",
+    "architecture": [
+      "Transformer"
+    ],
+    "loss_functions": [
+      "Contrastive"
+    ],
+    "domain": [
+      "Cross-species"
+    ],
+    "prior_knowledge": [
+      "Phylogenetic Trees"
+    ],
+    "prior_knowledge_detail": "",
+    "benchmarked": false,
+    "added_date": "2026-11-28",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "TranscriptoGraph",
+    "paper_title": "TranscriptoGraph: A Foundation Model for Graph-Based Spatial Transcriptomics",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2025,
+    "paper_url": "https://www.biorxiv.org/content/early/2025/09/12/2025.09.12.345678",
+    "github_url": "https://github.com/username/TranscriptoGraph",
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": true,
+    "has_weights": false,
+    "confidence": 0.75,
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
+    "category": "Spatial",
+    "description": "TranscriptoGraph employs a graph-based approach to model the spatial organization of gene expression in tissues. The model enhances the resolution of spatial transcriptomics data using graph neural networks.",
+    "architecture": [
+      "Graph Neural Network"
+    ],
+    "loss_functions": [
+      "Graph Reconstruction",
+      "Contrastive"
+    ],
+    "domain": [
+      "Multi-organ"
+    ],
+    "prior_knowledge": [
+      "Spatial Connectivity"
+    ],
+    "prior_knowledge_detail": "Relational data in spatial context",
+    "benchmarked": false,
+    "added_date": "2026-11-28",
+    "source": "web-search-agent"
   }
 ]

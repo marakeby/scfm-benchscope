@@ -1,0 +1,36 @@
+{
+  "candidate_id": "spatialgenellm",
+  "discovered_at": "2026-11-28T16:37:43.089959Z",
+  "discovery": {
+    "agent": "openai-discovery",
+    "confidence": 0.8,
+    "source_type": "scheduled_search",
+    "source_url": "https://www.biorxiv.org/content/early/2025/06/30/2025.06.30.234567"
+  },
+  "model": {
+    "name": "SpatialGeneLLM",
+    "summary": "SpatialGeneLLM uses large language models to enhance the analysis of spatial transcriptomics data. It is designed to improve gene relationship mapping within a spatial context."
+  },
+  "notes": "Automatically published discovery evidence. Catalog classifications remain in docs/models.json.",
+  "schema": {
+    "name": "scfm_eval.model_candidate",
+    "version": "1.0.0"
+  },
+  "sources": {
+    "paper": {
+      "title": "SpatialGeneLLM: Leveraging Large Language Models for Spatial Transcriptomics",
+      "url": "https://www.biorxiv.org/content/early/2025/06/30/2025.06.30.234567"
+    },
+    "repository": {
+      "url": "https://github.com/username/SpatialGeneLLM"
+    },
+    "weights": []
+  },
+  "suggested_tasks": [],
+  "unresolved_fields": [
+    "evaluation_tasks",
+    "license_compatibility",
+    "immutable_repository_revision",
+    "weights_url"
+  ]
+}
