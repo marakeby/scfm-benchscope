@@ -1,0 +1,43 @@
+{
+  "candidate_id": "cellgenomeai",
+  "discovered_at": "2026-12-07T21:24:33.695748Z",
+  "discovery": {
+    "agent": "openai-discovery",
+    "confidence": 0.8,
+    "source_type": "scheduled_search",
+    "source_url": "https://www.biorxiv.org/content/early/2025/06/15/2025.06.12.547919"
+  },
+  "model": {
+    "name": "CellGenomeAI",
+    "summary": "CellGenomeAI is a single-cell genomics foundation model leveraging the power of transformers to integrate scRNA-seq and ATAC-seq data. The model aims to enhance cellular state interpretations across diverse biological contexts."
+  },
+  "notes": "Automatically published discovery evidence. Catalog classifications remain in docs/models.json.",
+  "schema": {
+    "name": "scfm_eval.model_candidate",
+    "version": "1.0.0"
+  },
+  "sources": {
+    "paper": {
+      "title": "CellGenomeAI: A Foundation Model for Single-Cell Genomics",
+      "url": "https://www.biorxiv.org/content/early/2025/06/15/2025.06.12.547919"
+    },
+    "repository": {
+      "url": "https://github.com/researcher123/CellGenomeAI"
+    },
+    "weights": [
+      {
+        "access": "unknown",
+        "kind": "checkpoint",
+        "notes": "Discovery link; the integration planner must resolve exact files and checksums.",
+        "url": "https://huggingface.co/researcher123/CellGenomeAI"
+      }
+    ]
+  },
+  "suggested_tasks": [],
+  "unresolved_fields": [
+    "evaluation_tasks",
+    "license_compatibility",
+    "immutable_repository_revision",
+    "weight_file_checksums"
+  ]
+}

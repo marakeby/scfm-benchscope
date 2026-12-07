@@ -1,0 +1,36 @@
+{
+  "candidate_id": "multimodalomicsai",
+  "discovered_at": "2026-12-07T21:24:33.695748Z",
+  "discovery": {
+    "agent": "openai-discovery",
+    "confidence": 0.78,
+    "source_type": "scheduled_search",
+    "source_url": "https://arxiv.org/abs/2411.12389"
+  },
+  "model": {
+    "name": "MultiModalOmicsAI",
+    "summary": "The MultiModalOmicsAI model facilitates the integration of diverse single-cell omics datasets, enabling comprehensive analysis and deep insights into cellular processes."
+  },
+  "notes": "Automatically published discovery evidence. Catalog classifications remain in docs/models.json.",
+  "schema": {
+    "name": "scfm_eval.model_candidate",
+    "version": "1.0.0"
+  },
+  "sources": {
+    "paper": {
+      "title": "MultiModalOmicsAI: Integrating Multimodal Data for Comprehensive Single-Cell Analysis",
+      "url": "https://arxiv.org/abs/2411.12389"
+    },
+    "repository": {
+      "url": "https://github.com/omicslab/MultiModalOmicsAI"
+    },
+    "weights": []
+  },
+  "suggested_tasks": [],
+  "unresolved_fields": [
+    "evaluation_tasks",
+    "license_compatibility",
+    "immutable_repository_revision",
+    "weights_url"
+  ]
+}

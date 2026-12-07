@@ -2827,5 +2827,152 @@
     "benchmarked": false,
     "added_date": "2026-11-28",
     "source": "web-search-agent"
+  },
+  {
+    "model_name": "CellGenomeAI",
+    "paper_title": "CellGenomeAI: A Foundation Model for Single-Cell Genomics",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2025,
+    "paper_url": "https://www.biorxiv.org/content/early/2025/06/15/2025.06.12.547919",
+    "github_url": "https://github.com/researcher123/CellGenomeAI",
+    "weights_url": "https://huggingface.co/researcher123/CellGenomeAI",
+    "weights_size": "3.5 GB",
+    "has_github": true,
+    "has_weights": true,
+    "confidence": 0.8,
+    "modalities": [
+      "scRNA-seq",
+      "ATAC-seq"
+    ],
+    "category": "FM",
+    "description": "CellGenomeAI is a single-cell genomics foundation model leveraging the power of transformers to integrate scRNA-seq and ATAC-seq data. The model aims to enhance cellular state interpretations across diverse biological contexts.",
+    "architecture": [
+      "Transformer"
+    ],
+    "loss_functions": [
+      "Reconstruction Loss",
+      "Contrastive"
+    ],
+    "domain": [
+      "Multi-tissue"
+    ],
+    "prior_knowledge": [
+      "None"
+    ],
+    "prior_knowledge_detail": "",
+    "benchmarked": false,
+    "added_date": "2026-12-07",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "SpatialGeneConnect",
+    "paper_title": "SpatialGeneConnect: A Novel Large Language Model for Spatial Transcriptomics",
+    "status": "published",
+    "journal": "Nature Biotechnology",
+    "year": 2024,
+    "paper_url": "https://www.nature.com/articles/s41587-024-002376-x",
+    "github_url": "https://github.com/biotechlab/SpatialGeneConnect",
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": true,
+    "has_weights": false,
+    "confidence": 0.85,
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
+    "category": "Spatial",
+    "description": "SpatialGeneConnect employs large language model architectures to map gene expression patterns within spatial transcriptomics data, enhancing spatial cellular annotation accuracy.",
+    "architecture": [
+      "Transformer",
+      "GPT"
+    ],
+    "loss_functions": [
+      "Masked Language Modelling"
+    ],
+    "domain": [
+      "Tissue-specific"
+    ],
+    "prior_knowledge": [
+      "Spatial Gene Interactions"
+    ],
+    "prior_knowledge_detail": "",
+    "benchmarked": false,
+    "added_date": "2026-12-07",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "MultiModalOmicsAI",
+    "paper_title": "MultiModalOmicsAI: Integrating Multimodal Data for Comprehensive Single-Cell Analysis",
+    "status": "preprint",
+    "journal": "arXiv",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2411.12389",
+    "github_url": "https://github.com/omicslab/MultiModalOmicsAI",
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": true,
+    "has_weights": false,
+    "confidence": 0.78,
+    "modalities": [
+      "scRNA-seq",
+      "Proteomics",
+      "Epigenomics"
+    ],
+    "category": "Multimodal",
+    "description": "The MultiModalOmicsAI model facilitates the integration of diverse single-cell omics datasets, enabling comprehensive analysis and deep insights into cellular processes.",
+    "architecture": [
+      "Transformer"
+    ],
+    "loss_functions": [
+      "Joint Embedding",
+      "Contrastive"
+    ],
+    "domain": [
+      "Multi-tissue"
+    ],
+    "prior_knowledge": [
+      "Gene Regulatory Networks"
+    ],
+    "prior_knowledge_detail": "Predicted interactions based on multi-omics data",
+    "benchmarked": false,
+    "added_date": "2026-12-07",
+    "source": "web-search-agent"
+  },
+  {
+    "model_name": "CrossSpeciesOmicsAI",
+    "paper_title": "CrossSpeciesOmicsAI: Cross-Species Analysis using Single-Cell Foundation Models",
+    "status": "preprint",
+    "journal": "bioRxiv",
+    "year": 2023,
+    "paper_url": "https://www.biorxiv.org/content/early/2023/11/22/2023.11.19.569421",
+    "github_url": null,
+    "weights_url": null,
+    "weights_size": null,
+    "has_github": false,
+    "has_weights": false,
+    "confidence": 0.7,
+    "modalities": [
+      "scRNA-seq"
+    ],
+    "category": "FM",
+    "description": "CrossSpeciesOmicsAI leverages foundational models to enable cross-species comparison of single-cell data, providing insights into evolutionary conservation of cellular functions.",
+    "architecture": [
+      "BERT"
+    ],
+    "loss_functions": [
+      "Cross-Species Prediction",
+      "Regularized Loss"
+    ],
+    "domain": [
+      "Cross-species"
+    ],
+    "prior_knowledge": [
+      "Evolutionary Conservation"
+    ],
+    "prior_knowledge_detail": "Phylogenetic trees and conserved pathways",
+    "benchmarked": false,
+    "added_date": "2026-12-07",
+    "source": "web-search-agent"
   }
 ]

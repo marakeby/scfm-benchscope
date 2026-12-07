@@ -1,0 +1,34 @@
+{
+  "candidate_id": "crossspeciesomicsai",
+  "discovered_at": "2026-12-07T21:24:33.695748Z",
+  "discovery": {
+    "agent": "openai-discovery",
+    "confidence": 0.7,
+    "source_type": "scheduled_search",
+    "source_url": "https://www.biorxiv.org/content/early/2023/11/22/2023.11.19.569421"
+  },
+  "model": {
+    "name": "CrossSpeciesOmicsAI",
+    "summary": "CrossSpeciesOmicsAI leverages foundational models to enable cross-species comparison of single-cell data, providing insights into evolutionary conservation of cellular functions."
+  },
+  "notes": "Automatically published discovery evidence. Catalog classifications remain in docs/models.json.",
+  "schema": {
+    "name": "scfm_eval.model_candidate",
+    "version": "1.0.0"
+  },
+  "sources": {
+    "paper": {
+      "title": "CrossSpeciesOmicsAI: Cross-Species Analysis using Single-Cell Foundation Models",
+      "url": "https://www.biorxiv.org/content/early/2023/11/22/2023.11.19.569421"
+    },
+    "repository": null,
+    "weights": []
+  },
+  "suggested_tasks": [],
+  "unresolved_fields": [
+    "evaluation_tasks",
+    "license_compatibility",
+    "repository_url",
+    "weights_url"
+  ]
+}
